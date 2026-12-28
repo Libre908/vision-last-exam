@@ -1,0 +1,16 @@
+{
+  "diagnoses": {
+    "case_01.png": "malignant",
+    "case_02.png": "malignant",
+    "case_03.png": "malignant",
+    "case_04.png": "malignant",
+    "case_05.png": "benign",
+    "case_06.png": "malignant",
+    "case_07.png": "malignant",
+    "case_08.png": "benign",
+    "case_09.png": "benign",
+    "case_10.png": "benign",
+    "case_11.png": "benign",
+    "case_12.png": "benign"
+  }
+}
