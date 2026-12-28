@@ -1,0 +1,16 @@
+{
+  "predictions": {
+    "embryo_01": {"expansion": 4, "icm": "B", "te": "B"},
+    "embryo_02": {"expansion": 4, "icm": "B", "te": "B"},
+    "embryo_03": {"expansion": 4, "icm": "B", "te": "B"},
+    "embryo_04": {"expansion": 4, "icm": "B", "te": "B"},
+    "embryo_05": {"expansion": 4, "icm": "B", "te": "B"},
+    "embryo_06": {"expansion": 4, "icm": "B", "te": "B"},
+    "embryo_07": {"expansion": 4, "icm": "B", "te": "B"},
+    "embryo_08": {"expansion": 4, "icm": "B", "te": "B"},
+    "embryo_09": {"expansion": 4, "icm": "B", "te": "B"},
+    "embryo_10": {"expansion": 4, "icm": "B", "te": "B"},
+    "embryo_11": {"expansion": 4, "icm": "B", "te": "B"},
+    "embryo_12": {"expansion": 4, "icm": "B", "te": "B"}
+  }
+}

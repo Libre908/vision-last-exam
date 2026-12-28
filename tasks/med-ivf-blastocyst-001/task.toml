@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-ivf-blastocyst-001"
+version = "0.1.0"
+description = "Full 3-component clinical Gardner morphological grading (expansion stage 1-4, inner cell mass A/B/C/ND, trophectoderm A/B/C/ND) across 12 anonymized Day-5 human IVF blastocyst HMC microscopy images from 12 distinct patients against multi-embryologist gold-standard consensus."
+keywords = ["ivf", "blastocyst", "embryology", "gardner-grading", "microscopy", "micro-perception", "med"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "figshare"
+source_id = "10.6084/m9.figshare.20123153.v3"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 12
+image_resolution = "512x384"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 12/12 Day-5 human IVF blastocysts match exact senior-embryologist consensus Gardner grading across expansion, icm, and te (36/36 exact components)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
