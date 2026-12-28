@@ -1,0 +1,14 @@
+Third-Party Dataset Attribution Notice for med-larynx-cenbi-001
+
+Source Dataset:
+  Contact Endoscopy - Narrow Band Imaging (CE-NBI) Data Set for Laryngeal Lesion Assessment
+  Authors: Nazila Esmaeili, Nikolaos Davaris, Axel Boese, Alfredo Illanes, Michael Friebe, Christoph Arens
+  Repository: Zenodo (https://doi.org/10.5281/zenodo.6674034)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  License URL: https://creativecommons.org/licenses/by/4.0/
+
+Modifications:
+  Twelve distinct anonymized patient frames (6 benign, 6 malignant) were selected,
+  center-cropped to remove dark circular endoscopic vignette borders, resized to a
+  standardized 512x512 lossless PNG resolution, stripped of metadata/patient filenames,
+  and shuffled for offline evaluation.

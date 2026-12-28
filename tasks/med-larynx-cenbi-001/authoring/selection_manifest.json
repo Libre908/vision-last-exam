@@ -1,0 +1,98 @@
+[
+  {
+    "case": "case_01.png",
+    "label": "malignant",
+    "subtype": "SCC",
+    "patient": "Patient104",
+    "source_path": "Malignant/SCC/Patient104/P104 (41).jpg",
+    "vessel_score": 12.67
+  },
+  {
+    "case": "case_02.png",
+    "label": "malignant",
+    "subtype": "Carcinoma_in_situ",
+    "patient": "Patient117",
+    "source_path": "Malignant/Carcinoma_in_situ/Patient117/P117 (14).jpg",
+    "vessel_score": 9.79
+  },
+  {
+    "case": "case_03.png",
+    "label": "malignant",
+    "subtype": "SCC",
+    "patient": "Patient098",
+    "source_path": "Malignant/SCC/Patient098/P098 (113).jpg",
+    "vessel_score": 7.79
+  },
+  {
+    "case": "case_04.png",
+    "label": "malignant",
+    "subtype": "SCC",
+    "patient": "Patient114",
+    "source_path": "Malignant/SCC/Patient114/P114 (55).jpg",
+    "vessel_score": 8.33
+  },
+  {
+    "case": "case_05.png",
+    "label": "benign",
+    "subtype": "Reinkes_edema",
+    "patient": "Patient079",
+    "source_path": "Benign/Reinkes_edema/Patient079/P079 (28).jpg",
+    "vessel_score": 10.95
+  },
+  {
+    "case": "case_06.png",
+    "label": "benign",
+    "subtype": "Papillomatosis",
+    "patient": "Patient133",
+    "source_path": "Benign/Papillomatosis/Patient133/P133 (60).jpg",
+    "vessel_score": 8.66
+  },
+  {
+    "case": "case_07.png",
+    "label": "benign",
+    "subtype": "Low_grade_dysplasia",
+    "patient": "Patient074",
+    "source_path": "Benign/Low_grade_dysplasia/Patient074/P074 (39).jpg",
+    "vessel_score": 13.81
+  },
+  {
+    "case": "case_08.png",
+    "label": "benign",
+    "subtype": "Cyst",
+    "patient": "Patient103",
+    "source_path": "Benign/Cyst/Patient103/P103 (17).jpg",
+    "vessel_score": 14.6
+  },
+  {
+    "case": "case_09.png",
+    "label": "malignant",
+    "subtype": "High_grade_dysplasia",
+    "patient": "Patient024",
+    "source_path": "Malignant/High_grade_dysplasia/Patient024/P024 (20).jpg",
+    "vessel_score": 7.85
+  },
+  {
+    "case": "case_10.png",
+    "label": "benign",
+    "subtype": "Reinkes_edema",
+    "patient": "Patient059",
+    "source_path": "Benign/Reinkes_edema/Patient059/P059 (1).jpg",
+    "vessel_score": 6.82
+  },
+  {
+    "case": "case_11.png",
+    "label": "benign",
+    "subtype": "Reinkes_edema",
+    "patient": "Patient168",
+    "source_path": "Benign/Reinkes_edema/Patient168/P168 (34).jpg",
+    "vessel_score": 6.86
+  },
+  {
+    "case": "case_12.png",
+    "label": "malignant",
+    "subtype": "High_grade_dysplasia",
+    "patient": "Patient148",
+    "source_path": "Malignant/High_grade_dysplasia/Patient148/P148 (48).jpg",
+    "vessel_score": 7.54
+  }
+]

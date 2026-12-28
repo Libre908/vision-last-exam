@@ -1,0 +1,97 @@
+{
+  "mean_r": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "mean_g": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "mean_b": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "std_g": {
+    "best_1d_matched": 9,
+    "total": 12,
+    "reward": 0
+  },
+  "mean_hue": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "mean_sat": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "mean_val": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "mean_lab_a": {
+    "best_1d_matched": 9,
+    "total": 12,
+    "reward": 0
+  },
+  "mean_lab_b": {
+    "best_1d_matched": 9,
+    "total": 12,
+    "reward": 0
+  },
+  "laplacian_var": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "canny_density": {
+    "best_1d_matched": 9,
+    "total": 12,
+    "reward": 0
+  },
+  "sobel_mag_mean": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "orient_entropy": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "fft_hf_ratio": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "vessel_s2_mean": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "vessel_s2_p95": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "vessel_s4_mean": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "vessel_s4_p95": {
+    "best_1d_matched": 8,
+    "total": 12,
+    "reward": 0
+  },
+  "standardized_loo_1nn": {
+    "matched": 2,
+    "total": 12,
+    "reward": 0
+  }
+}
