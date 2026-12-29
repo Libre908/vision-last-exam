@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-otolith-age-001"
+version = "0.1.0"
+description = "Sclerochronology annulus counting and integer age estimation across 12 area-standardized Northeast Arctic cod sagittal otolith transverse cross-sections with 2 spring-spawning calibration references"
+keywords = ["vle", "superhuman-vision", "otolith", "sclerochronology", "fisheries", "microscopy", "annuli", "micro-perception", "D03", "bio"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "nmdc"
+source_id = "doi:10.21335/NMDC-1826273218"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 14
+image_resolution = "1280x960"
+reward_rule = "binary pass/fail {0, 1}: 1 iff every specimen O01..O12 is within +-1 year of the official IMR laboratory age reading AND overall mean absolute error is <= 0.75 years (exact integer criterion: sum_abs_err * 4 <= 3 * 12)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

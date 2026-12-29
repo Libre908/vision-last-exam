@@ -1,0 +1,125 @@
+{
+  "best": {
+    "geom__loo_ridge": {
+      "reward": 0,
+      "within_1yr": "7/12",
+      "exact": "3/12",
+      "mae": 1.4167,
+      "tau": 0.7091
+    }
+  },
+  "all": {
+    "raw_radial_peaks_med": {
+      "reward": 0,
+      "within_1yr": "2/12",
+      "exact": "0/12",
+      "mae": 4.75,
+      "tau": 0.0
+    },
+    "raw_radial_peaks_p75": {
+      "reward": 0,
+      "within_1yr": "5/12",
+      "exact": "2/12",
+      "mae": 3.0,
+      "tau": 0.1429
+    },
+    "raw_radial_peaks_max": {
+      "reward": 0,
+      "within_1yr": "1/12",
+      "exact": "0/12",
+      "mae": 3.6667,
+      "tau": 0.1481
+    },
+    "geom__loo_ridge": {
+      "reward": 0,
+      "within_1yr": "7/12",
+      "exact": "3/12",
+      "mae": 1.4167,
+      "tau": 0.7091
+    },
+    "geom__loo_1nn": {
+      "reward": 0,
+      "within_1yr": "5/12",
+      "exact": "1/12",
+      "mae": 1.8333,
+      "tau": 0.4386
+    },
+    "inten__loo_ridge": {
+      "reward": 0,
+      "within_1yr": "5/12",
+      "exact": "3/12",
+      "mae": 1.9167,
+      "tau": 0.2
+    },
+    "inten__loo_1nn": {
+      "reward": 0,
+      "within_1yr": "5/12",
+      "exact": "2/12",
+      "mae": 2.25,
+      "tau": 0.2
+    },
+    "radial_peaks__loo_ridge": {
+      "reward": 0,
+      "within_1yr": "4/12",
+      "exact": "2/12",
+      "mae": 2.75,
+      "tau": -0.7826
+    },
+    "radial_peaks__loo_1nn": {
+      "reward": 0,
+      "within_1yr": "3/12",
+      "exact": "1/12",
+      "mae": 3.1667,
+      "tau": -0.0714
+    },
+    "radial_fft__loo_ridge": {
+      "reward": 0,
+      "within_1yr": "4/12",
+      "exact": "2/12",
+      "mae": 3.0833,
+      "tau": -0.24
+    },
+    "radial_fft__loo_1nn": {
+      "reward": 0,
+      "within_1yr": "2/12",
+      "exact": "0/12",
+      "mae": 3.4167,
+      "tau": -0.0175
+    },
+    "gabor_edge__loo_ridge": {
+      "reward": 0,
+      "within_1yr": "5/12",
+      "exact": "2/12",
+      "mae": 2.1667,
+      "tau": 0.2414
+    },
+    "gabor_edge__loo_1nn": {
+      "reward": 0,
+      "within_1yr": "6/12",
+      "exact": "0/12",
+      "mae": 1.6667,
+      "tau": 0.4909
+    },
+    "combined_all__loo_ridge": {
+      "reward": 0,
+      "within_1yr": "4/12",
+      "exact": "1/12",
+      "mae": 2.1667,
+      "tau": 0.3725
+    },
+    "combined_all__loo_1nn": {
+      "reward": 0,
+      "within_1yr": "3/12",
+      "exact": "0/12",
+      "mae": 2.5,
+      "tau": 0.2143
+    },
+    "const_median": {
+      "reward": 0,
+      "within_1yr": "4/12",
+      "exact": "1/12",
+      "mae": 2.3333,
+      "tau": 0.0
+    }
+  }
+}

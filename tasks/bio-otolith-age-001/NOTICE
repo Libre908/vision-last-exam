@@ -1,0 +1,14 @@
+Dataset Attribution and License Notice
+======================================
+
+Task ID: bio-otolith-age-001
+Source Dataset: Data for: An efficient protocol and data set for automated otolith image analysis (Northeast Arctic cod otolith photos, 2017 surveys)
+Authors: Savannah Carolyn Myers, Anders Thorsen, Jane Aanestad Godiksen, Ketil Malde, and Nils Olav Handegard
+Institution: Institute of Marine Research (IMR), Norway
+Repository: Norwegian Marine Data Centre (NMDC)
+Persistent Identifier: https://doi.org/10.21335/NMDC-1826273218
+Mirror Archive Used for Reproducible Extraction: Emulated-Inc/sci-cod-otolith-age-new-year (train.tar, 2017 survey subset)
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/)
+
+Modifications:
+The 14 stereomicroscope images packaged in environment/assets/ (REF_01_age05.jpg, REF_02_age12.jpg, and O01.jpg through O12.jpg) are derived from 14 distinct Lofoten spring spawning-survey Northeast Arctic cod (Gadus morhua) broken sagittal otolith photographs (photo 2.jpg per specimen). Each cross-section has been segmented, rotated to align its major axis horizontally, area-standardized to an identical otolith pixel area (235,000 px on a 1280x960 canvas while preserving aspect ratio), Lab L-channel quantile-normalized inside the otolith mask, anonymized, and stripped of all EXIF/image metadata for offline benchmark evaluation.
